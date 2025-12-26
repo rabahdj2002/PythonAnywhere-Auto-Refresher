@@ -1,0 +1,5 @@
+{
+    "threshold_days": 10,
+    "loop_interval_seconds": 300,
+    "headless_mode": true
+}
